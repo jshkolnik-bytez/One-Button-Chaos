@@ -5,6 +5,9 @@ You skate through a city, and every 12 seconds the city zone changes, and so doe
 
 Made by **jshkolnik**.
 
+This is the link you play the game on!
+ https://jshkolnik-bytez.github.io/One-Button-Chaos/
+
 ## The zones
 
 | Zone | Button | What it does |
@@ -76,4 +79,3 @@ The compiled Rust game is already in `core/pkg/`, so if you don't have wasm-pack
 - **Pixel art** is all drawn in code: the city zones in `src/art/`, and the skaters and boards by `tools/make_crew.py`.
 - **Tests**: `npm test` runs the Rust tests, including a bot that proves every zone can be beaten with every skater and board.
 
-https://jshkolnik-bytez.github.io/One-Button-Chaos/
